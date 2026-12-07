@@ -12,12 +12,12 @@
 
 ### 🚀 About me
 
-I build full-stack applications, desktop tools, and AI-assisted workflows. My interests span backend architecture, local-first software, and practical uses of LLMs.
+I'm a software developer with a background at **IIT (BHU), Varanasi**. I build web and desktop applications that turn everyday problems into useful tools—from organizing focused work to making documents easier to explore.
 
-- 🎓 IIT (BHU), Varanasi
-- 🛠 Building tools that bring planning, focused work, and information together
-- 🌱 Exploring distributed systems, retrieval-augmented generation (RAG), and automation
-- 🧩 Enjoy data structures, algorithms, and problem-solving
+- 💻 Focused on full-stack development and backend architecture
+- 🤖 Building with LLMs, document retrieval, and workflow automation
+- 🌱 Exploring distributed systems and local-first application design
+- 🧩 Drawn to the problem-solving behind algorithms and well-designed software
 
 <br clear="both">
 
@@ -26,24 +26,24 @@ I build full-stack applications, desktop tools, and AI-assisted workflows. My in
 ## 👨‍💻 Featured projects
 
 ### 🧭 [Wayfarer](https://github.com/VAbhijith2003github/wayfarer)
-A local-first productivity workspace for Windows, with an Android mobile preview. Brings tasks, projects, focus timers, journals, and habits into one place.
+A personal productivity workspace that connects daily planning with focused work. Combines task and project management, focus timers, journaling, and habit tracking in a local-first Windows app, with an Android companion in preview.
 
 **Built with:** Electron, React, Node.js, Firebase, React Native / Expo  
 [Application source](https://github.com/VAbhijith2003github/wayfarer) · [Companion website source](https://github.com/VAbhijith2003github/wayfarer-website)
 
 ### 📚 [Lipi AI](https://github.com/VAbhijith2003github/Lipi-AI)
-A desktop document and study assistant with a PDF workspace and RAG-based question answering. Supports local models through Ollama and cloud models through Gemini.
+A desktop study assistant for reading PDFs and asking questions grounded in their contents. Uses retrieval-augmented generation (RAG) and persistent document indexing, with a side-by-side PDF viewer and a choice of local models through Ollama or cloud models through Gemini.
 
 **Built with:** React, Electron, Python, FastAPI, LangChain, ChromaDB
 
 ### 🛒 [GoGrocers](https://github.com/VAbhijith2003github/gogrocers)
-An e-commerce project exploring full-stack development and AI integrations.
+A full-stack grocery e-commerce application pairing a React storefront with a Node.js backend. Brings together customer-facing shopping experiences and AI integrations, with a focus on the architecture behind an end-to-end web application.
 
 **Built with:** React, Node.js, MongoDB  
 [Frontend](https://github.com/VAbhijith2003github/gogrocers) · [Backend](https://github.com/VAbhijith2003github/gogrocers-backend)
 
 ### ⚙️ Juniper
-An AI automation assistant connecting WhatsApp triggers with email summaries and calendar workflows.
+An AI assistant that turns WhatsApp messages into automated email and calendar workflows. Connects n8n with Gemini to summarize emails and coordinate routine tasks through a conversational interface.
 
 **Built with:** n8n, Gemini API
 
