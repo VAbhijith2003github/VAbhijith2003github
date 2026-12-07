@@ -1,84 +1,54 @@
-[![MasterHead](https://repository-images.githubusercontent.com/588181932/e36ec678-7984-4cdd-8e4c-a3932772ff8e)](https://github.com/VAbhijith2003github)
-
-<h1 align="center">Hi 👋, I'm V Abhijith</h1>
-<h3 align="center">Software Developer | Scalable Systems & AI-Powered Applications</h3>
-
-<img alt="coding" width="400" align="right" 
-src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExNDk4ZDI4OTQzZTk2ZTZjNWQ3MmVkNmZkMmI3OWEwMGEzOThjNmUxOCZlcD12MV9pbnRlcm5hbF9naWZzX2dpZklkJmN0PWc/qgQUggAC3Pfv687qPC/giphy.gif">
-
----
-
-### 🚀 About Me
-
-- 🎓 Final-year student at **IIT (BHU), Varanasi**
-- 💻 Passionate about building **scalable backend systems**, full-stack applications, and **AI-powered solutions**
-- 🔭 Currently working on **GoGrocers – Scalable AI-integrated E-commerce Platform**
-- 🤖 Exploring **LLMs, automation workflows, agentic systems, and distributed system design**
-- 📈 Strong in **Data Structures & Algorithms** and problem-solving
-
----
-
-### 🛠 Current Focus
-
-- Microservices architecture & scalable systems  
-- Backend engineering with Node.js  
-- Cloud deployment (AWS, load balancing)  
-- AI integrations & automation  
-- Performance optimization (caching, async processing)  
-
----
-
-### 👨‍💻 Projects
-
-- 🛒 **GoGrocers** – Scalable AI-powered E-commerce platform with microservices, hybrid databases, caching, Kafka-based event processing, and cloud deployment  
-- ⚙️ **Juniper** – AI-powered automation assistant using N8N, Gemini API, WhatsApp triggers, email summarization, and calendar integration  
-
----
-
-### 💬 Ask me about
-
-**Full-stack development, backend systems, scalable architecture, AI integrations, MERN stack, DSA**
-
----
-
-### 📫 Reach me at
-
-**v.abhijith.mst21@itbhu.ac.in**
-
----
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://www.linkedin.com/in/v-abhijith-1a6592226/" target="blank">
-<img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" height="30" width="40" />
-</a>
-<a href="https://www.instagram.com/abhijithvenugopal/" target="blank">
-<img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" height="30" width="40" />
-</a>
-<a href="https://www.codechef.com/users/vabhijith2003" target="blank">
-<img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.1.0/icons/codechef.svg" height="30" width="40" />
-</a>
-<a href="https://codeforces.com/profile/v_abhijith_2003" target="blank">
-<img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codeforces.svg" height="30" width="40" />
-</a>
-<a href="https://www.leetcode.com/vabhijith2003" target="blank">
-<img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" height="30" width="40" />
-</a>
+<h1 align="center">Hi, I'm V Abhijith 👋</h1>
+<p align="center"><strong>Software Developer · Backend Systems · Desktop Apps · Applied AI</strong></p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/v-abhijith-1a6592226/">LinkedIn</a> ·
+  <a href="mailto:v.abhijith.mst21@itbhu.ac.in">Email</a> ·
+  <a href="https://github.com/VAbhijith2003github?tab=repositories">Projects</a>
 </p>
 
----
+I build full-stack applications, desktop tools, and AI-assisted workflows. My interests span backend architecture, local-first software, and practical uses of LLMs.
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left">
+- 🎓 IIT (BHU), Varanasi
+- 🛠 Building tools that bring planning, focused work, and information together
+- 🌱 Exploring distributed systems, retrieval-augmented generation (RAG), and automation
+- 🧩 Enjoy data structures, algorithms, and problem-solving
 
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" width="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" width="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" width="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" width="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" width="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" width="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="40"/>
+## Featured projects
 
-</p>
+### [Wayfarer](https://github.com/VAbhijith2003github/wayfarer)
+A local-first productivity workspace for Windows, with an Android mobile preview. Brings tasks, projects, focus timers, journals, and habits into one place.
+
+**Built with:** Electron, React, Node.js, Firebase, React Native / Expo  
+[Application source](https://github.com/VAbhijith2003github/wayfarer) · [Companion website source](https://github.com/VAbhijith2003github/wayfarer-website)
+
+### [Lipi AI](https://github.com/VAbhijith2003github/Lipi-AI)
+A desktop document and study assistant with a PDF workspace and RAG-based question answering. Supports local models through Ollama and cloud models through Gemini.
+
+**Built with:** React, Electron, Python, FastAPI, LangChain, ChromaDB
+
+### [GoGrocers](https://github.com/VAbhijith2003github/gogrocers)
+An e-commerce project exploring full-stack development and AI integrations.
+
+**Built with:** React, Node.js, MongoDB  
+[Frontend](https://github.com/VAbhijith2003github/gogrocers) · [Backend](https://github.com/VAbhijith2003github/gogrocers-backend)
+
+### Juniper
+An AI automation assistant connecting WhatsApp triggers with email summaries and calendar workflows.
+
+**Built with:** n8n, Gemini API
+
+## Technologies
+
+| Area | Tools |
+| --- | --- |
+| Languages | JavaScript, TypeScript, Python, C++ |
+| Web & desktop | React, Node.js, Electron |
+| Backend & data | FastAPI, PostgreSQL, MongoDB, Firebase |
+| AI & automation | LangChain, ChromaDB, Ollama, Gemini API, n8n |
+| Development | Git, GitHub |
+
+## Problem-solving & connections
+
+[LeetCode](https://www.leetcode.com/vabhijith2003) · [Codeforces](https://codeforces.com/profile/v_abhijith_2003) · [CodeChef](https://www.codechef.com/users/vabhijith2003) · [Instagram](https://www.instagram.com/abhijithvenugopal/)
+
+Want to talk about backend systems, full-stack development, desktop apps, or AI integrations? Reach me on [LinkedIn](https://www.linkedin.com/in/v-abhijith-1a6592226/) or [email](mailto:v.abhijith.mst21@itbhu.ac.in).
